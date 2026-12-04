@@ -1,0 +1,65 @@
+season,team_id,team_name,reference_count,reference_probability,fpga_count,difference,match
+2025,0,Duke,1710,0.171,1710,0,True
+2025,1,Alabama,665,0.0665,665,0,True
+2025,2,Wisconsin,221,0.0221,221,0,True
+2025,3,Arizona,216,0.0216,216,0,True
+2025,4,Oregon,40,0.004,40,0,True
+2025,5,BYU,141,0.0141,141,0,True
+2025,6,Saint Mary's,62,0.0062,62,0,True
+2025,7,Mississippi St.,26,0.0026,26,0,True
+2025,8,Baylor,24,0.0024,24,0,True
+2025,9,Vanderbilt,8,0.0008,8,0,True
+2025,10,VCU,9,0.0009,9,0,True
+2025,11,Liberty,11,0.0011,11,0,True
+2025,12,Akron,6,0.0006,6,0,True
+2025,13,Montana,0,0.0,0,0,True
+2025,14,Robert Morris,0,0.0,0,0,True
+2025,15,Mount St. Mary's,1,0.0001,1,0,True
+2025,16,Houston,819,0.0819,819,0,True
+2025,17,Tennessee,360,0.036,360,0,True
+2025,18,Kentucky,267,0.0267,267,0,True
+2025,19,Purdue,141,0.0141,141,0,True
+2025,20,Clemson,66,0.0066,66,0,True
+2025,21,Illinois,103,0.0103,103,0,True
+2025,22,UCLA,26,0.0026,26,0,True
+2025,23,Gonzaga,76,0.0076,76,0,True
+2025,24,Georgia,4,0.0004,4,0,True
+2025,25,Utah St.,16,0.0016,16,0,True
+2025,26,Xavier,3,0.0003,3,0,True
+2025,27,McNeese St.,3,0.0003,3,0,True
+2025,28,High Point,2,0.0002,2,0,True
+2025,29,Troy,0,0.0,0,0,True
+2025,30,Wofford,0,0.0,0,0,True
+2025,31,SIU Edwardsville,0,0.0,0,0,True
+2025,32,Auburn,1385,0.1385,1385,0,True
+2025,33,Michigan St.,199,0.0199,199,0,True
+2025,34,Iowa St.,266,0.0266,266,0,True
+2025,35,Texas A&M,32,0.0032,32,0,True
+2025,36,Michigan,25,0.0025,25,0,True
+2025,37,Mississippi,22,0.0022,22,0,True
+2025,38,Marquette,10,0.001,10,0,True
+2025,39,Louisville,7,0.0007,7,0,True
+2025,40,Creighton,2,0.0002,2,0,True
+2025,41,New Mexico,3,0.0003,3,0,True
+2025,42,North Carolina,1,0.0001,1,0,True
+2025,43,UC San Diego,2,0.0002,2,0,True
+2025,44,Yale,0,0.0,0,0,True
+2025,45,Lipscomb,0,0.0,0,0,True
+2025,46,Bryant,0,0.0,0,0,True
+2025,47,Alabama St.,0,0.0,0,0,True
+2025,48,Florida,1301,0.1301,1301,0,True
+2025,49,St. John's,272,0.0272,272,0,True
+2025,50,Texas Tech,702,0.0702,702,0,True
+2025,51,Maryland,171,0.0171,171,0,True
+2025,52,Memphis,34,0.0034,34,0,True
+2025,53,Missouri,370,0.037,370,0,True
+2025,54,Kansas,62,0.0062,62,0,True
+2025,55,Connecticut,40,0.004,40,0,True
+2025,56,Oklahoma,14,0.0014,14,0,True
+2025,57,Arkansas,19,0.0019,19,0,True
+2025,58,Drake,24,0.0024,24,0,True
+2025,59,Colorado St.,5,0.0005,5,0,True
+2025,60,Grand Canyon,1,0.0001,1,0,True
+2025,61,UNC Wilmington,5,0.0005,5,0,True
+2025,62,Nebraska Omaha,0,0.0,0,0,True
+2025,63,Norfolk St.,0,0.0,0,0,True
